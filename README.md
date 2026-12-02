@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Taha Mohamed 👋
 
-<!--
-**Taha-Mohamed-T/Taha-Mohamed-T** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year AI student at Minia National University (Faculty of Computers & AI), aspiring Data Scientist.
+I build data analysis and machine learning projects in Python, and I'm currently learning PyTorch.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, SQL
+- **Data & ML:** Pandas, NumPy, scikit-learn, TensorFlow/Keras
+- **NLP & CV:** TF-IDF text classification, transfer learning (MobileNetV2)
+- **Tools:** Git, Streamlit, Flask, MySQL, Power BI
+- **Learning now:** PyTorch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- **Retail Product Recognition**: image classification with transfer learning (MobileNetV2)
+- **AG News Classification**: text classification with TF-IDF, Naive Bayes, Logistic Regression and LinearSVC
+- **Movie Data Analysis**: exploratory data analysis
+- **Titanic Survival Prediction**: classification model
+
+## Contact
+📧 tahamohamed725345@gmail.com
+🔗 linkedin.com/in/taha--mohamed
